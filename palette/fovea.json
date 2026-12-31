@@ -1,0 +1,45 @@
+{
+  "name": "Fovea",
+  "version": "0.1.0",
+  "description": "Optically calibrated, anti-halation colorscheme ecosystem for long coding sessions.",
+  "flavors": {
+    "dusk": {
+      "name": "Fovea Dusk",
+      "appearance": "dark",
+      "colors": {
+        "bg": "#211f1c",
+        "surface": "#2a2723",
+        "overlay": "#332f2a",
+        "border": "#3d3832",
+        "fg": "#dfd7cb",
+        "muted": "#968d80",
+        "amber": "#d8a05e",
+        "sage": "#8eb08e",
+        "teal": "#85aba5",
+        "sand": "#c9b078",
+        "clay": "#cf8b72",
+        "rose": "#cf7470",
+        "mauve": "#b594a8"
+      }
+    },
+    "paper": {
+      "name": "Fovea Paper",
+      "appearance": "light",
+      "colors": {
+        "bg": "#f2ede4",
+        "surface": "#e7e0d3",
+        "overlay": "#ddd4c4",
+        "border": "#cfc6b6",
+        "fg": "#332f2a",
+        "muted": "#736b5e",
+        "amber": "#9e5d18",
+        "sage": "#3f6b47",
+        "teal": "#2f6a66",
+        "sand": "#85641b",
+        "clay": "#a64d32",
+        "rose": "#a63a3a",
+        "mauve": "#7a4c6b"
+      }
+    }
+  }
+}
