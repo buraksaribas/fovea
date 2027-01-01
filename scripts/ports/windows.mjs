@@ -1,6 +1,6 @@
 import { hexToRgb } from '../lib/color.mjs';
 
-export function buildWindowsTheme(flavor) {
+export function buildWindowsTheme(key, flavor) {
   const c = flavor.colors;
   const [bgR, bgG, bgB] = hexToRgb(c.bg);
   const accentHex = c.amber.replace('#', '').toUpperCase();
@@ -49,7 +49,7 @@ DefaultValue=Windows Default
 DefaultValue.MUI=@main.cpl,-1020
 
 [Control Panel\\Desktop]
-Wallpaper=
+Wallpaper=%LOCALAPPDATA%\\Microsoft\\Windows\\Themes\\fovea-${key}.jpg
 TileWallpaper=0
 WallpaperStyle=10
 Pattern=

@@ -84,7 +84,7 @@ for (const [key, flavor] of Object.entries(spec.flavors)) {
   );
 
   const winThemePath = `ports/windows/fovea-${key}.theme`;
-  writeFileSync(resolve(root, winThemePath), buildWindowsTheme(flavor), 'utf8');
+  writeFileSync(resolve(root, winThemePath), buildWindowsTheme(key, flavor), 'utf8');
   console.log(`  -> wrote ${winThemePath}`);
 }
 

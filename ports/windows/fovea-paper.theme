@@ -41,7 +41,7 @@ DefaultValue=Windows Default
 DefaultValue.MUI=@main.cpl,-1020
 
 [Control Panel\Desktop]
-Wallpaper=
+Wallpaper=%LOCALAPPDATA%\Microsoft\Windows\Themes\fovea-paper.jpg
 TileWallpaper=0
 WallpaperStyle=10
 Pattern=

@@ -44,7 +44,8 @@ Fovea avoids harsh pure black (`#000000`) and pure white (`#ffffff`) extremes, p
 | **VS Code** | [`ports/vscode/`](ports/vscode/README.md) | Full workbench, TextMate, semantic highlighting, integrated terminal — [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=burksribs.fovea-theme) |
 | **Neovim** | [`ports/neovim/`](ports/neovim/README.md) | Pure Lua colorscheme plugin, Treesitter, LSP, diagnostics, popular plugins, lualine themes |
 | **Windows Terminal** | [`ports/windows-terminal/`](ports/windows-terminal/README.md) | Drop-in JSON Fragment Extension, standalone schemes, optional tab bar UI themes |
-| **Windows 10 / 11** | [`ports/windows/`](ports/windows/README.md) | Native `.theme` files with Dark/Light system & app modes, solid anti-halation desktop background, and amber accent |
+| **Windows 10 / 11** | [`ports/windows/`](ports/windows/README.md) | Native `.theme` files with Dark/Light system & app modes, matching wallpapers, and amber accent |
+| **Wallpapers** | [`wallpapers/`](wallpapers/README.md) | Matching 16:9 anti-halation Dusk & Paper desktop wallpapers + `lutgen` palette commands |
 | **tmux** | [`ports/tmux/`](ports/tmux/README.md) | Status bar, tabs, pane borders, copy mode, popups, menus, dynamic loader (no Nerd Fonts required) |
 | **Bash & fzf** | [`ports/bash/`](ports/bash/README.md) | Truecolor prompt with Git branch indicator and matching `FZF_DEFAULT_OPTS` |
 

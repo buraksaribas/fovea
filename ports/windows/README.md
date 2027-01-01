@@ -14,12 +14,12 @@ Provides native Windows `.theme` files for both flavors with solid anti-halation
 1. Double-click `fovea-dusk.theme` or `fovea-paper.theme`.
 2. Windows automatically applies the theme and saves it under **Settings → Personalization → Themes**.
 
-### Option B: Install Both into Windows Themes Folder
+### Option B: Install Both Themes + Wallpapers into Windows Themes Folder
 
-Copy both `.theme` files into your user Themes directory so you can switch between **Fovea Dusk** and **Fovea Paper** anytime in **Settings → Personalization → Themes**:
+Copy both `.theme` files and matching wallpapers from `wallpapers/` into your user Themes directory so switching between **Fovea Dusk** and **Fovea Paper** in **Settings → Personalization → Themes** updates the wallpaper, accent color, and Dark/Light mode together:
 
 ```powershell
-Copy-Item .\ports\windows\*.theme "$env:LOCALAPPDATA\Microsoft\Windows\Themes\"
+Copy-Item .\ports\windows\*.theme, .\wallpapers\*.jpg "$env:LOCALAPPDATA\Microsoft\Windows\Themes\"
 ```
 
 ## Notes
