@@ -94,9 +94,11 @@ console.log('\n=== Shared Port Manifests ===');
 writeJson('ports/windows-terminal/fovea.json', buildWindowsTerminalFragment(spec.flavors));
 writeJson('ports/windows-terminal/themes.json', buildWindowsTerminalThemes(spec.flavors));
 writeJson('ports/vscode/package.json', buildVscodePackageJson(spec));
-const iconPng = buildVscodeIconPng(spec);
+const iconPng = buildVscodeIconPng(spec, 256);
 writeFileSync(resolve(root, 'assets/icon.png'), iconPng);
 console.log('  -> wrote assets/icon.png');
+writeFileSync(resolve(root, 'assets/icon-128.png'), buildVscodeIconPng(spec, 128));
+console.log('  -> wrote assets/icon-128.png');
 writeFileSync(resolve(root, 'ports/vscode/icon.png'), iconPng);
 console.log('  -> wrote ports/vscode/icon.png');
 

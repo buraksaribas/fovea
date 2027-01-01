@@ -59,13 +59,13 @@ function roundedRectSdf(x, y, cx, cy, hw, hh, r) {
   return outside + inside - r;
 }
 
-export function buildVscodeIconPng(spec) {
+export function buildVscodeIconPng(spec, size = 256) {
   const d = spec.flavors.dusk.colors;
   const p = spec.flavors.paper.colors;
 
-  const size = 256;
-  const cx = 128;
-  const cy = 128;
+  const scale = size / 256;
+  const cx = size / 2;
+  const cy = size / 2;
   const samples = 4;
   const sampleCount = samples * samples;
 
@@ -80,8 +80,8 @@ export function buildVscodeIconPng(spec) {
   const paperBg = hexToRgb(p.bg);
 
   function sampleColor(x, y) {
-    const dx = x - cx;
-    const dy = y - cy;
+    const dx = (x - cx) / scale;
+    const dy = (y - cy) / scale;
     const r = Math.hypot(dx, dy);
 
     // Center fovea pinpoint
@@ -104,7 +104,7 @@ export function buildVscodeIconPng(spec) {
       if (deg >= -176 && deg <= -94) return duskSage;
     }
     // Inner rounded square card (x, y in [12, 244], corner radius 44, border 2.5px)
-    const sd = roundedRectSdf(x, y, cx, cy, 116, 116, 44);
+    const sd = roundedRectSdf(dx + 128, dy + 128, 128, 128, 116, 116, 44);
     if (sd <= 0) {
       if (sd >= -2.5) return duskBorder;
       return duskSurface;

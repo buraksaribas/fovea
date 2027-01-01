@@ -66,9 +66,6 @@ function baseManifest(spec, { id, name, description }) {
     author: 'Burak Sarıbaş',
     homepage_url: 'https://github.com/buraksaribas/fovea',
     icons: {
-      48: 'icon.png',
-      96: 'icon.png',
-      128: 'icon.png',
       256: 'icon.png',
     },
     browser_specific_settings: {
@@ -133,9 +130,6 @@ export function buildFirefoxDynamicExtension(spec) {
     author: 'Burak Sarıbaş',
     homepage_url: 'https://github.com/buraksaribas/fovea',
     icons: {
-      48: 'icon.png',
-      96: 'icon.png',
-      128: 'icon.png',
       256: 'icon.png',
     },
     permissions: ['theme', 'storage'],
