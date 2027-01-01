@@ -29,6 +29,7 @@ import {
   buildAllSwatches,
   buildPaletteShowcaseSvg,
 } from './ports/palette-preview.mjs';
+import { buildWindowsTheme } from './ports/windows.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const spec = JSON.parse(readFileSync(resolve(root, 'palette/fovea.json'), 'utf8'));
@@ -48,6 +49,7 @@ mkdirSync(resolve(root, 'ports/antigravity/assets'), { recursive: true });
 mkdirSync(resolve(root, 'ports/obsidian'), { recursive: true });
 mkdirSync(resolve(root, 'ports/firefox/fovea'), { recursive: true });
 mkdirSync(resolve(root, 'assets/swatches'), { recursive: true });
+mkdirSync(resolve(root, 'ports/windows'), { recursive: true });
 
 for (const [key, flavor] of Object.entries(spec.flavors)) {
   const c = flavor.colors;
@@ -80,6 +82,10 @@ for (const [key, flavor] of Object.entries(spec.flavors)) {
     `ports/firefox/fovea-${key}/manifest.json`,
     buildFirefoxFlavorManifest(spec, key, flavor),
   );
+
+  const winThemePath = `ports/windows/fovea-${key}.theme`;
+  writeFileSync(resolve(root, winThemePath), buildWindowsTheme(flavor), 'utf8');
+  console.log(`  -> wrote ${winThemePath}`);
 }
 
 console.log('\n=== Shared Port Manifests ===');
