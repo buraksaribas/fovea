@@ -95,6 +95,8 @@ writeJson('ports/windows-terminal/fovea.json', buildWindowsTerminalFragment(spec
 writeJson('ports/windows-terminal/themes.json', buildWindowsTerminalThemes(spec.flavors));
 writeJson('ports/vscode/package.json', buildVscodePackageJson(spec));
 const iconPng = buildVscodeIconPng(spec);
+writeFileSync(resolve(root, 'assets/icon.png'), iconPng);
+console.log('  -> wrote assets/icon.png');
 writeFileSync(resolve(root, 'ports/vscode/icon.png'), iconPng);
 console.log('  -> wrote ports/vscode/icon.png');
 
