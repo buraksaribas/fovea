@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Fovea Theme</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Fovea</h1>
+    <span id="status" class="status">Auto</span>
+  </header>
+  <div class="options" role="radiogroup" aria-label="Fovea theme mode">
+    <button type="button" class="option" data-mode="auto">
+      <span class="swatch swatch-auto"></span>
+      <span class="meta">
+        <strong>Auto</strong>
+        <small>Follow system / browser</small>
+      </span>
+    </button>
+    <button type="button" class="option" data-mode="dusk">
+      <span class="swatch swatch-dusk"></span>
+      <span class="meta">
+        <strong>Fovea Dusk</strong>
+        <small>Dark · warm charcoal</small>
+      </span>
+    </button>
+    <button type="button" class="option" data-mode="paper">
+      <span class="swatch swatch-paper"></span>
+      <span class="meta">
+        <strong>Fovea Paper</strong>
+        <small>Light · warm paper</small>
+      </span>
+    </button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

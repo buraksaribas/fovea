@@ -2,10 +2,11 @@
 
 Generated from `palette/fovea.json` by `node scripts/build.mjs`.
 
-Provides three WebExtension static theme variants:
-- **`fovea/`** — Adaptive theme that follows your OS color scheme automatically (`theme` = **Fovea Paper**, `dark_theme` = **Fovea Dusk**).
-- **`fovea-dusk/`** — Dedicated dark theme (`#211f1c` soft warm charcoal + `#dfd7cb` warm parchment).
-- **`fovea-paper/`** — Dedicated light theme (`#f2ede4` warm paper + `#332f2a` deep warm ink).
+Provides four WebExtension theme variants:
+- **`fovea-adaptive/` (Recommended for true adaptive switching)** — Dynamic theme extension using `browser.theme.update()` + `prefers-color-scheme` listener (with a toolbar popup for `Auto` / `Fovea Dusk` / `Fovea Paper`). Unlike Firefox's static `dark_theme` key, this updates `browser.theme.getCurrent()` properly so theme-aware add-ons (Sidebery, Tree Style Tab, Bitwarden, etc.) always receive the active Dark or Light palette.
+- **`fovea/`** — Static adaptive theme (`theme` = **Fovea Paper**, `dark_theme` = **Fovea Dusk**).
+- **`fovea-dusk/`** — Dedicated static dark theme (`#211f1c` soft warm charcoal + `#dfd7cb` warm parchment).
+- **`fovea-paper/`** — Dedicated static light theme (`#f2ede4` warm paper + `#332f2a` deep warm ink).
 
 Covers window frame, tabs, toolbar, URL bar focus & selection, icons, popups/menus, sidebars, and the New Tab Page (`about:newtab`).
 

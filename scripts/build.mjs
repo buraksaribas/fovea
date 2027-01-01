@@ -22,6 +22,7 @@ import {
 } from './ports/obsidian.mjs';
 import {
   buildFirefoxAdaptiveManifest,
+  buildFirefoxDynamicExtension,
   buildFirefoxFlavorManifest,
   buildFirefoxUserContentCss,
 } from './ports/firefox.mjs';
@@ -48,6 +49,7 @@ mkdirSync(resolve(root, 'ports/antigravity/themes'), { recursive: true });
 mkdirSync(resolve(root, 'ports/antigravity/assets'), { recursive: true });
 mkdirSync(resolve(root, 'ports/obsidian'), { recursive: true });
 mkdirSync(resolve(root, 'ports/firefox/fovea'), { recursive: true });
+mkdirSync(resolve(root, 'ports/firefox/fovea-adaptive'), { recursive: true });
 mkdirSync(resolve(root, 'assets/swatches'), { recursive: true });
 mkdirSync(resolve(root, 'ports/windows'), { recursive: true });
 
@@ -114,6 +116,14 @@ for (const key of Object.keys(spec.flavors)) {
 }
 writeFileSync(resolve(root, 'ports/firefox/userContent.css'), buildFirefoxUserContentCss(spec), 'utf8');
 console.log('  -> wrote ports/firefox/userContent.css');
+
+for (const [fileName, content] of Object.entries(buildFirefoxDynamicExtension(spec))) {
+  const outPath = `ports/firefox/fovea-adaptive/${fileName}`;
+  writeFileSync(resolve(root, outPath), content, 'utf8');
+  console.log(`  -> wrote ${outPath}`);
+}
+writeFileSync(resolve(root, 'ports/firefox/fovea-adaptive/icon.png'), iconPng);
+console.log('  -> wrote ports/firefox/fovea-adaptive/icon.png');
 
 writeFileSync(resolve(root, 'assets/palette.svg'), buildPaletteShowcaseSvg(spec), 'utf8');
 console.log('  -> wrote assets/palette.svg');
