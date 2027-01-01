@@ -1,0 +1,62 @@
+{
+  "manifest_version": 2,
+  "name": "Fovea Dusk",
+  "version": "0.1.0",
+  "description": "Fovea Dusk — Optically calibrated, anti-halation colorscheme ecosystem for long coding sessions.",
+  "author": "Burak Sarıbaş",
+  "homepage_url": "https://github.com/buraksaribas/fovea",
+  "icons": {
+    "256": "icon.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "fovea-dusk@fovea.theme",
+      "strict_min_version": "109.0"
+    }
+  },
+  "theme": {
+    "properties": {
+      "color_scheme": "dark",
+      "content_color_scheme": "dark"
+    },
+    "colors": {
+      "frame": "#211f1c",
+      "frame_inactive": "#2a2723",
+      "tab_background_text": "#968d80",
+      "tab_selected": "#2a2723",
+      "tab_text": "#dfd7cb",
+      "tab_line": "#d8a05e",
+      "tab_loading": "#d8a05e",
+      "toolbar": "#2a2723",
+      "toolbar_text": "#dfd7cb",
+      "toolbar_top_separator": "#3d3832",
+      "toolbar_bottom_separator": "#3d3832",
+      "toolbar_vertical_separator": "#3d3832",
+      "toolbar_field": "#211f1c",
+      "toolbar_field_text": "#dfd7cb",
+      "toolbar_field_border": "#3d3832",
+      "toolbar_field_focus": "#211f1c",
+      "toolbar_field_text_focus": "#dfd7cb",
+      "toolbar_field_border_focus": "#d8a05e",
+      "toolbar_field_highlight": "#d8a05e",
+      "toolbar_field_highlight_text": "#211f1c",
+      "icons": "#968d80",
+      "icons_attention": "#d8a05e",
+      "button_background_hover": "#332f2a",
+      "button_background_active": "#3d3832",
+      "popup": "#2a2723",
+      "popup_text": "#dfd7cb",
+      "popup_border": "#3d3832",
+      "popup_highlight": "#332f2a",
+      "popup_highlight_text": "#dfd7cb",
+      "sidebar": "#2a2723",
+      "sidebar_text": "#dfd7cb",
+      "sidebar_border": "#3d3832",
+      "sidebar_highlight": "#332f2a",
+      "sidebar_highlight_text": "#dfd7cb",
+      "ntp_background": "#211f1c",
+      "ntp_card_background": "#2a2723",
+      "ntp_text": "#dfd7cb"
+    }
+  }
+}

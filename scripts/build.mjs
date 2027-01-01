@@ -20,6 +20,10 @@ import {
   buildObsidianManifest,
   buildObsidianThemeCss,
 } from './ports/obsidian.mjs';
+import {
+  buildFirefoxAdaptiveManifest,
+  buildFirefoxFlavorManifest,
+} from './ports/firefox.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const spec = JSON.parse(readFileSync(resolve(root, 'palette/fovea.json'), 'utf8'));
@@ -37,6 +41,7 @@ mkdirSync(resolve(root, 'ports/tmux'), { recursive: true });
 mkdirSync(resolve(root, 'ports/antigravity/themes'), { recursive: true });
 mkdirSync(resolve(root, 'ports/antigravity/assets'), { recursive: true });
 mkdirSync(resolve(root, 'ports/obsidian'), { recursive: true });
+mkdirSync(resolve(root, 'ports/firefox/fovea'), { recursive: true });
 
 for (const [key, flavor] of Object.entries(spec.flavors)) {
   const c = flavor.colors;
@@ -63,6 +68,12 @@ for (const [key, flavor] of Object.entries(spec.flavors)) {
   console.log(`  -> wrote ${tmuxPath}`);
 
   writeJson(`ports/antigravity/themes/fovea-${key}.json`, buildAntigravityTheme(key, flavor));
+
+  mkdirSync(resolve(root, `ports/firefox/fovea-${key}`), { recursive: true });
+  writeJson(
+    `ports/firefox/fovea-${key}/manifest.json`,
+    buildFirefoxFlavorManifest(spec, key, flavor),
+  );
 }
 
 console.log('\n=== Shared Port Manifests ===');
@@ -80,6 +91,15 @@ console.log('  -> wrote ports/antigravity/assets/icon.png');
 writeJson('ports/obsidian/manifest.json', buildObsidianManifest(spec));
 writeFileSync(resolve(root, 'ports/obsidian/theme.css'), buildObsidianThemeCss(spec), 'utf8');
 console.log('  -> wrote ports/obsidian/theme.css');
+
+writeJson('ports/firefox/fovea/manifest.json', buildFirefoxAdaptiveManifest(spec));
+writeFileSync(resolve(root, 'ports/firefox/fovea/icon.png'), iconPng);
+console.log('  -> wrote ports/firefox/fovea/icon.png');
+for (const key of Object.keys(spec.flavors)) {
+  const iconPath = `ports/firefox/fovea-${key}/icon.png`;
+  writeFileSync(resolve(root, iconPath), iconPng);
+  console.log(`  -> wrote ${iconPath}`);
+}
 
 const tmuxPluginPath = resolve(root, 'ports/tmux/fovea.tmux');
 writeFileSync(tmuxPluginPath, buildTmuxPlugin(), 'utf8');

@@ -38,6 +38,7 @@ Fovea avoids harsh pure black (`#000000`) and pure white (`#ffffff`) extremes, p
 | --- | --- | --- |
 | **Antigravity** | [`ports/antigravity/`](ports/antigravity/README.md) | Paired Dark/Light UI theme plugin with Strong Contrast overrides and Prism syntax tokens |
 | **Obsidian** | [`ports/obsidian/`](ports/obsidian/README.md) | Dual-mode CSS theme covering headings, callouts, code blocks, tags, graph view, and Canvas |
+| **Firefox** | [`ports/firefox/`](ports/firefox/README.md) | Static WebExtension themes (`fovea` adaptive + standalone `fovea-dusk` / `fovea-paper`) |
 | **VS Code** | [`ports/vscode/`](ports/vscode/README.md) | Full workbench, TextMate, semantic highlighting, integrated terminal (`burksribs.fovea-theme`) |
 | **Neovim** | [`ports/neovim/`](ports/neovim/README.md) | Pure Lua colorscheme plugin, Treesitter, LSP, diagnostics, popular plugins, lualine themes |
 | **Windows Terminal** | [`ports/windows-terminal/`](ports/windows-terminal/README.md) | Drop-in JSON Fragment Extension, standalone schemes, optional tab bar UI themes |

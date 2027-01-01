@@ -1,0 +1,62 @@
+{
+  "manifest_version": 2,
+  "name": "Fovea Paper",
+  "version": "0.1.0",
+  "description": "Fovea Paper — Optically calibrated, anti-halation colorscheme ecosystem for long coding sessions.",
+  "author": "Burak Sarıbaş",
+  "homepage_url": "https://github.com/buraksaribas/fovea",
+  "icons": {
+    "256": "icon.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "fovea-paper@fovea.theme",
+      "strict_min_version": "109.0"
+    }
+  },
+  "theme": {
+    "properties": {
+      "color_scheme": "light",
+      "content_color_scheme": "light"
+    },
+    "colors": {
+      "frame": "#f2ede4",
+      "frame_inactive": "#e7e0d3",
+      "tab_background_text": "#736b5e",
+      "tab_selected": "#e7e0d3",
+      "tab_text": "#332f2a",
+      "tab_line": "#9e5d18",
+      "tab_loading": "#9e5d18",
+      "toolbar": "#e7e0d3",
+      "toolbar_text": "#332f2a",
+      "toolbar_top_separator": "#cfc6b6",
+      "toolbar_bottom_separator": "#cfc6b6",
+      "toolbar_vertical_separator": "#cfc6b6",
+      "toolbar_field": "#f2ede4",
+      "toolbar_field_text": "#332f2a",
+      "toolbar_field_border": "#cfc6b6",
+      "toolbar_field_focus": "#f2ede4",
+      "toolbar_field_text_focus": "#332f2a",
+      "toolbar_field_border_focus": "#9e5d18",
+      "toolbar_field_highlight": "#9e5d18",
+      "toolbar_field_highlight_text": "#faf8f4",
+      "icons": "#736b5e",
+      "icons_attention": "#9e5d18",
+      "button_background_hover": "#ddd4c4",
+      "button_background_active": "#cfc6b6",
+      "popup": "#e7e0d3",
+      "popup_text": "#332f2a",
+      "popup_border": "#cfc6b6",
+      "popup_highlight": "#ddd4c4",
+      "popup_highlight_text": "#332f2a",
+      "sidebar": "#e7e0d3",
+      "sidebar_text": "#332f2a",
+      "sidebar_border": "#cfc6b6",
+      "sidebar_highlight": "#ddd4c4",
+      "sidebar_highlight_text": "#332f2a",
+      "ntp_background": "#f2ede4",
+      "ntp_card_background": "#e7e0d3",
+      "ntp_text": "#332f2a"
+    }
+  }
+}
