@@ -12,6 +12,10 @@ import { buildVscodePackageJson, buildVscodeTheme } from './ports/vscode.mjs';
 import { buildVscodeIconPng } from './ports/vscode-icon.mjs';
 import { buildNeovimPort } from './ports/neovim.mjs';
 import { buildTmuxConf, buildTmuxPlugin } from './ports/tmux.mjs';
+import {
+  buildAntigravityPluginJson,
+  buildAntigravityTheme,
+} from './ports/antigravity.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const spec = JSON.parse(readFileSync(resolve(root, 'palette/fovea.json'), 'utf8'));
@@ -26,6 +30,8 @@ mkdirSync(resolve(root, 'ports/bash'), { recursive: true });
 mkdirSync(resolve(root, 'ports/windows-terminal'), { recursive: true });
 mkdirSync(resolve(root, 'ports/vscode/themes'), { recursive: true });
 mkdirSync(resolve(root, 'ports/tmux'), { recursive: true });
+mkdirSync(resolve(root, 'ports/antigravity/themes'), { recursive: true });
+mkdirSync(resolve(root, 'ports/antigravity/assets'), { recursive: true });
 
 for (const [key, flavor] of Object.entries(spec.flavors)) {
   const c = flavor.colors;
@@ -50,14 +56,21 @@ for (const [key, flavor] of Object.entries(spec.flavors)) {
   const tmuxPath = `ports/tmux/fovea-${key}.conf`;
   writeFileSync(resolve(root, tmuxPath), buildTmuxConf(key, flavor), 'utf8');
   console.log(`  -> wrote ${tmuxPath}`);
+
+  writeJson(`ports/antigravity/themes/fovea-${key}.json`, buildAntigravityTheme(key, flavor));
 }
 
 console.log('\n=== Shared Port Manifests ===');
 writeJson('ports/windows-terminal/fovea.json', buildWindowsTerminalFragment(spec.flavors));
 writeJson('ports/windows-terminal/themes.json', buildWindowsTerminalThemes(spec.flavors));
 writeJson('ports/vscode/package.json', buildVscodePackageJson(spec));
-writeFileSync(resolve(root, 'ports/vscode/icon.png'), buildVscodeIconPng(spec));
+const iconPng = buildVscodeIconPng(spec);
+writeFileSync(resolve(root, 'ports/vscode/icon.png'), iconPng);
 console.log('  -> wrote ports/vscode/icon.png');
+
+writeJson('ports/antigravity/plugin.json', buildAntigravityPluginJson(spec));
+writeFileSync(resolve(root, 'ports/antigravity/assets/icon.png'), iconPng);
+console.log('  -> wrote ports/antigravity/assets/icon.png');
 
 const tmuxPluginPath = resolve(root, 'ports/tmux/fovea.tmux');
 writeFileSync(tmuxPluginPath, buildTmuxPlugin(), 'utf8');

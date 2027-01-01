@@ -1,0 +1,24 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "fovea",
+  "displayName": "Fovea",
+  "version": "0.1.0",
+  "description": "Optically calibrated, anti-halation colorscheme ecosystem for long coding sessions.",
+  "author": {
+    "name": "Burak Sarıbaş",
+    "url": "https://github.com/buraksaribas"
+  },
+  "homepage": "https://github.com/buraksaribas/fovea",
+  "repository": "https://github.com/buraksaribas/fovea",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "colorscheme",
+    "fovea",
+    "dark",
+    "light",
+    "anti-halation",
+    "eye-care"
+  ],
+  "logo": "assets/icon.png"
+}
