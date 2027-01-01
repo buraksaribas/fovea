@@ -1,5 +1,7 @@
 # Fovea for Obsidian
 
+![Fovea Dusk in Obsidian](screenshot.png)
+
 Generated from `palette/fovea.json` by `node scripts/build.mjs`.
 
 Single dual-mode Obsidian theme supporting both appearances automatically:
