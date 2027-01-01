@@ -12,6 +12,12 @@ Built purely on Obsidian's native CSS custom properties (no remote assets, no `!
 
 ## Installation
 
+### Obsidian Community Themes (Dedicated Repository)
+
+The standalone Obsidian distribution repository (with root-level `manifest.json`, `theme.css`, `screenshot.png`, and GitHub Releases) is published at **[buraksaribas/fovea-obsidian](https://github.com/buraksaribas/fovea-obsidian)**.
+
+### Manual Installation from Monorepo
+
 Copy `ports/obsidian` into your vault's `.obsidian/themes/Fovea` directory (the folder name **must** be `Fovea` to match `manifest.json`):
 
 - **macOS / Linux:**
