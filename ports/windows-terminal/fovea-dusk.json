@@ -1,0 +1,23 @@
+{
+  "name": "Fovea Dusk",
+  "background": "#211f1c",
+  "foreground": "#dfd7cb",
+  "cursorColor": "#d8a05e",
+  "selectionBackground": "#3d3832",
+  "black": "#332f2a",
+  "red": "#cf7470",
+  "green": "#8eb08e",
+  "yellow": "#d8a05e",
+  "blue": "#96a3a6",
+  "purple": "#b594a8",
+  "cyan": "#85aba5",
+  "white": "#cdc5b8",
+  "brightBlack": "#968d80",
+  "brightRed": "#cf8b72",
+  "brightGreen": "#9db799",
+  "brightYellow": "#c9b078",
+  "brightBlue": "#a3acad",
+  "brightPurple": "#bda0ae",
+  "brightCyan": "#95b3ac",
+  "brightWhite": "#dfd7cb"
+}

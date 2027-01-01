@@ -1,0 +1,34 @@
+{
+  "themes": [
+    {
+      "name": "Fovea Dusk",
+      "window": {
+        "applicationTheme": "dark"
+      },
+      "tab": {
+        "background": "#211f1c",
+        "unfocusedBackground": "#2a2723",
+        "showCloseButton": "hover"
+      },
+      "tabRow": {
+        "background": "#2a2723",
+        "unfocusedBackground": "#332f2a"
+      }
+    },
+    {
+      "name": "Fovea Paper",
+      "window": {
+        "applicationTheme": "light"
+      },
+      "tab": {
+        "background": "#f2ede4",
+        "unfocusedBackground": "#e7e0d3",
+        "showCloseButton": "hover"
+      },
+      "tabRow": {
+        "background": "#e7e0d3",
+        "unfocusedBackground": "#ddd4c4"
+      }
+    }
+  ]
+}
