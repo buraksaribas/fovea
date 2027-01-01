@@ -146,7 +146,7 @@ export function buildFirefoxDynamicExtension(spec) {
     },
     browser_specific_settings: {
       gecko: {
-        id: 'fovea-adaptive@fovea.theme',
+        id: 'fovea-adaptive@buraksaribas.github.io',
         strict_min_version: '140.0',
         data_collection_permissions: {
           required: ['none'],
