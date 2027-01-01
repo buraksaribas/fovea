@@ -1,7 +1,5 @@
 # Fovea for Windows Terminal
 
-Generated from `palette/fovea.json` by `node scripts/build.mjs`.
-
 Includes both flavors:
 - **Fovea Dusk** (`dark`)
 - **Fovea Paper** (`light`)

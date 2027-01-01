@@ -1,7 +1,5 @@
 # Fovea for Neovim
 
-Generated from `palette/fovea.json` by `node scripts/build.mjs`.
-
 Includes both flavors plus automatic switching based on `vim.o.background`:
 - **Fovea Dusk** (`:colorscheme fovea-dusk`) — Warm charcoal (`#211f1c`) + warm parchment (`#dfd7cb`) for low-light sessions.
 - **Fovea Paper** (`:colorscheme fovea-paper`) — Warm paper (`#f2ede4`) + deep warm ink (`#332f2a`) for daylight sessions.
@@ -27,21 +25,6 @@ Includes highlight groups for core UI, standard syntax, Treesitter, Diagnostics,
   config = function(plugin, opts)
     vim.opt.rtp:append(plugin.dir .. "/ports/neovim")
     require("fovea").setup(opts)
-    vim.cmd.colorscheme("fovea")
-  end,
-}
-```
-
-### lazy.nvim (Local Checkout)
-
-```lua
-{
-  dir = "/path/to/fovea/ports/neovim",
-  name = "fovea",
-  lazy = false,
-  priority = 1000,
-  config = function()
-    require("fovea").setup()
     vim.cmd.colorscheme("fovea")
   end,
 }

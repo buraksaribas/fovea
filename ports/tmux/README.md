@@ -1,7 +1,5 @@
 # Fovea for tmux
 
-Generated from `palette/fovea.json` by `node scripts/build.mjs`.
-
 Includes both flavors with clean, distraction-free styling (no Nerd Fonts required) and exposed `#{@fovea_*}` options:
 - **Fovea Dusk** (`fovea-dusk.conf`) — Soft warm charcoal (`#211f1c`) + warm parchment (`#dfd7cb`).
 - **Fovea Paper** (`fovea-paper.conf`) — Warm paper (`#f2ede4`) + deep warm ink (`#332f2a`).

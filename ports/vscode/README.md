@@ -52,14 +52,6 @@ Fovea avoids harsh pure black (`#000000`) and pure white (`#ffffff`) extremes, p
 }
 ```
 
-## Building from Source
-
-This extension is generated from the single-source palette in the [Fovea repository](https://github.com/buraksaribas/fovea). To package a `.vsix` locally, run inside `ports/vscode`:
-
-```bash
-npx @vscode/vsce package
-```
-
 ## License
 
-MIT — Copyright (c) 2026-2027 Burak Sarıbaş
+MIT — Copyright (c) 2026-2027 Burak Sarıbaş · [Source Repository](https://github.com/buraksaribas/fovea)

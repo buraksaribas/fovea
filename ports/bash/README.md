@@ -1,7 +1,5 @@
 # Fovea for Bash & fzf
 
-Generated from `palette/fovea.json` by `node scripts/build.mjs`.
-
 Provides a clean truecolor `PS1` prompt (with active Git branch display), exports `FOVEA_FLAVOR`, and configures matching `FZF_DEFAULT_OPTS` for both flavors:
 - **Fovea Dusk** (`fovea-dusk.sh`) — Soft warm charcoal (`#211f1c`) + warm parchment (`#dfd7cb`).
 - **Fovea Paper** (`fovea-paper.sh`) — Warm paper (`#f2ede4`) + deep warm ink (`#332f2a`).

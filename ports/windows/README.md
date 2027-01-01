@@ -1,28 +1,23 @@
 # Fovea for Windows 10 / 11
 
-Generated from `palette/fovea.json` by `node scripts/build.mjs`.
+Native Windows `.theme` files for both flavors with matching anti-halation wallpapers (plus solid fallback backgrounds), Fovea amber accent colors, and matching System/App appearance modes (zero registry hacks, zero third-party patchers):
 
-Provides native Windows `.theme` files for both flavors with solid anti-halation desktop backgrounds, Fovea amber accent colors, and matching System/App appearance modes (zero registry hacks, zero third-party patchers):
-
-- **Fovea Dusk** (`fovea-dusk.theme`) — Dark mode (`SystemMode=Dark`, `AppMode=Dark`), solid warm charcoal background (`#211f1c`), warm amber accent (`#d8a05e`).
-- **Fovea Paper** (`fovea-paper.theme`) — Light mode (`SystemMode=Light`, `AppMode=Light`), solid warm paper background (`#f2ede4`), warm amber accent (`#9e5d18`).
+- **Fovea Dusk** (`fovea-dusk.theme`) — Dark mode, warm charcoal background (`#211f1c`), warm amber accent (`#d8a05e`), matching twilight wallpaper.
+- **Fovea Paper** (`fovea-paper.theme`) — Light mode, warm paper background (`#f2ede4`), warm amber accent (`#9e5d18`), matching daylight wallpaper.
 
 ## Installation & Activation
 
-### Option A: Double-Click (Easiest)
+### Install Themes + Wallpapers (Recommended)
 
-1. Double-click `fovea-dusk.theme` or `fovea-paper.theme`.
-2. Windows automatically applies the theme and saves it under **Settings → Personalization → Themes**.
-
-### Option B: Install Both Themes + Wallpapers into Windows Themes Folder
-
-Copy both `.theme` files and matching wallpapers from `wallpapers/` into your user Themes directory so switching between **Fovea Dusk** and **Fovea Paper** in **Settings → Personalization → Themes** updates the wallpaper, accent color, and Dark/Light mode together:
+Copy both `.theme` files and matching wallpapers from `wallpapers/` into your Windows Themes folder so switching between **Fovea Dusk** and **Fovea Paper** in **Settings → Personalization → Themes** updates the wallpaper, accent color, and Dark/Light mode together:
 
 ```powershell
 Copy-Item .\ports\windows\*.theme, .\wallpapers\*.jpg "$env:LOCALAPPDATA\Microsoft\Windows\Themes\"
 ```
 
+Then open **Settings → Personalization → Themes** and select **Fovea Dusk** or **Fovea Paper** (or double-click either `.theme` file directly).
+
 ## Notes
 
-- Pairing `fovea-dusk.theme` / `fovea-paper.theme` with the adaptive **Fovea** Firefox theme and **Fovea** Antigravity theme automatically switches their Dark/Light flavors whenever you switch between Fovea Dusk and Fovea Paper in Windows Settings.
+- Switching between **Fovea Dusk** and **Fovea Paper** in Windows automatically updates adaptive **Fovea** themes in Firefox, VS Code, Obsidian, and Antigravity.
 - To show the amber accent on title bars and window borders as well, enable **Show accent color on title bars and window borders** under **Settings → Personalization → Colors**.

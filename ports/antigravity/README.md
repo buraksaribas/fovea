@@ -1,7 +1,5 @@
 # Fovea for Google Antigravity
 
-Generated from `palette/fovea.json` by `node scripts/build.mjs`.
-
 Registers a paired **Fovea** theme preset across both Dark and Light modes (pure anti-halation color palette, no wallpapers):
 - **Fovea Dusk** (`mode: "dark"`) — Soft warm charcoal (`#211f1c`) + warm parchment (`#dfd7cb`).
 - **Fovea Paper** (`mode: "light"`) — Warm paper (`#f2ede4`) + deep warm ink (`#332f2a`).
