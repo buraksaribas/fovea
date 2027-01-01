@@ -16,6 +16,10 @@ import {
   buildAntigravityPluginJson,
   buildAntigravityTheme,
 } from './ports/antigravity.mjs';
+import {
+  buildObsidianManifest,
+  buildObsidianThemeCss,
+} from './ports/obsidian.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const spec = JSON.parse(readFileSync(resolve(root, 'palette/fovea.json'), 'utf8'));
@@ -32,6 +36,7 @@ mkdirSync(resolve(root, 'ports/vscode/themes'), { recursive: true });
 mkdirSync(resolve(root, 'ports/tmux'), { recursive: true });
 mkdirSync(resolve(root, 'ports/antigravity/themes'), { recursive: true });
 mkdirSync(resolve(root, 'ports/antigravity/assets'), { recursive: true });
+mkdirSync(resolve(root, 'ports/obsidian'), { recursive: true });
 
 for (const [key, flavor] of Object.entries(spec.flavors)) {
   const c = flavor.colors;
@@ -71,6 +76,10 @@ console.log('  -> wrote ports/vscode/icon.png');
 writeJson('ports/antigravity/plugin.json', buildAntigravityPluginJson(spec));
 writeFileSync(resolve(root, 'ports/antigravity/assets/icon.png'), iconPng);
 console.log('  -> wrote ports/antigravity/assets/icon.png');
+
+writeJson('ports/obsidian/manifest.json', buildObsidianManifest(spec));
+writeFileSync(resolve(root, 'ports/obsidian/theme.css'), buildObsidianThemeCss(spec), 'utf8');
+console.log('  -> wrote ports/obsidian/theme.css');
 
 const tmuxPluginPath = resolve(root, 'ports/tmux/fovea.tmux');
 writeFileSync(tmuxPluginPath, buildTmuxPlugin(), 'utf8');

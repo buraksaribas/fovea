@@ -37,6 +37,7 @@ Fovea avoids harsh pure black (`#000000`) and pure white (`#ffffff`) extremes, p
 | Tool | Location | Highlights |
 | --- | --- | --- |
 | **Antigravity** | [`ports/antigravity/`](ports/antigravity/README.md) | Paired Dark/Light UI theme plugin with Strong Contrast overrides and Prism syntax tokens |
+| **Obsidian** | [`ports/obsidian/`](ports/obsidian/README.md) | Dual-mode CSS theme covering headings, callouts, code blocks, tags, graph view, and Canvas |
 | **VS Code** | [`ports/vscode/`](ports/vscode/README.md) | Full workbench, TextMate, semantic highlighting, integrated terminal (`burksribs.fovea-theme`) |
 | **Neovim** | [`ports/neovim/`](ports/neovim/README.md) | Pure Lua colorscheme plugin, Treesitter, LSP, diagnostics, popular plugins, lualine themes |
 | **Windows Terminal** | [`ports/windows-terminal/`](ports/windows-terminal/README.md) | Drop-in JSON Fragment Extension, standalone schemes, optional tab bar UI themes |
@@ -64,8 +65,7 @@ Running `node scripts/build.mjs` prints the WCAG contrast report for both flavor
 
 ## Roadmap
 
-- `ports/obsidian`
-- Community-contributed terminal and editor ports
+- Community-contributed terminal, editor, and app ports (e.g. Ghostty, Alacritty, WezTerm, Zsh/Starship, Zed)
 
 ## License
 
