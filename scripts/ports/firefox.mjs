@@ -81,7 +81,7 @@ export function buildFirefoxFlavorManifest(spec, key, flavor) {
   const mode = flavor.appearance;
   return {
     ...baseManifest(spec, {
-      id: `fovea-${key}@fovea.theme`,
+      id: `fovea-${key}@buraksaribas.github.io`,
       name: flavor.name,
       description: `${flavor.name} — ${spec.description}`,
     }),
