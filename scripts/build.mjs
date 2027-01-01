@@ -23,6 +23,7 @@ import {
 import {
   buildFirefoxAdaptiveManifest,
   buildFirefoxFlavorManifest,
+  buildFirefoxUserContentCss,
 } from './ports/firefox.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -100,6 +101,8 @@ for (const key of Object.keys(spec.flavors)) {
   writeFileSync(resolve(root, iconPath), iconPng);
   console.log(`  -> wrote ${iconPath}`);
 }
+writeFileSync(resolve(root, 'ports/firefox/userContent.css'), buildFirefoxUserContentCss(spec), 'utf8');
+console.log('  -> wrote ports/firefox/userContent.css');
 
 const tmuxPluginPath = resolve(root, 'ports/tmux/fovea.tmux');
 writeFileSync(tmuxPluginPath, buildTmuxPlugin(), 'utf8');

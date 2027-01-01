@@ -26,3 +26,14 @@ zip -r ../fovea-dusk.xpi manifest.json icon.png
 
 - **Standard Firefox:** Upload the `.xpi` to [addons.mozilla.org (AMO)](https://addons.mozilla.org/developers/) (Listed or Unlisted self-distribution) to receive a Mozilla-signed `.xpi`, then install it permanently.
 - **Firefox Developer Edition / Nightly / LibreWolf / Zen:** You can install the `.xpi` directly after setting `xpinstall.signatures.required` to `false` in `about:config`.
+
+## Optional: Styling `about:preferences`, `about:addons`, and New Tab Buttons (`userContent.css`)
+
+Firefox's WebExtension Theme API intentionally does not allow extensions to override internal `about:*` page accent buttons or links (such as the purple buttons on `about:newtab` or `about:preferences`).
+
+To apply Fovea Dusk and Fovea Paper to all internal Firefox `about:*` pages as well:
+
+1. Open `about:config` and set `toolkit.legacyUserProfileCustomizations.stylesheets` to `true`.
+2. Open `about:support`, find **Profile Folder**, and click **Open Folder**.
+3. Create a `chrome` folder inside your profile folder and copy `ports/firefox/userContent.css` into `chrome/userContent.css`.
+4. Restart Firefox.
