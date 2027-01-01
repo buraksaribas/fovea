@@ -25,6 +25,10 @@ import {
   buildFirefoxFlavorManifest,
   buildFirefoxUserContentCss,
 } from './ports/firefox.mjs';
+import {
+  buildAllSwatches,
+  buildPaletteShowcaseSvg,
+} from './ports/palette-preview.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const spec = JSON.parse(readFileSync(resolve(root, 'palette/fovea.json'), 'utf8'));
@@ -43,6 +47,7 @@ mkdirSync(resolve(root, 'ports/antigravity/themes'), { recursive: true });
 mkdirSync(resolve(root, 'ports/antigravity/assets'), { recursive: true });
 mkdirSync(resolve(root, 'ports/obsidian'), { recursive: true });
 mkdirSync(resolve(root, 'ports/firefox/fovea'), { recursive: true });
+mkdirSync(resolve(root, 'assets/swatches'), { recursive: true });
 
 for (const [key, flavor] of Object.entries(spec.flavors)) {
   const c = flavor.colors;
@@ -103,6 +108,14 @@ for (const key of Object.keys(spec.flavors)) {
 }
 writeFileSync(resolve(root, 'ports/firefox/userContent.css'), buildFirefoxUserContentCss(spec), 'utf8');
 console.log('  -> wrote ports/firefox/userContent.css');
+
+writeFileSync(resolve(root, 'assets/palette.svg'), buildPaletteShowcaseSvg(spec), 'utf8');
+console.log('  -> wrote assets/palette.svg');
+const swatches = buildAllSwatches(spec);
+for (const [relPath, svg] of Object.entries(swatches)) {
+  writeFileSync(resolve(root, relPath), svg, 'utf8');
+}
+console.log(`  -> wrote ${Object.keys(swatches).length} swatch SVGs under assets/swatches/`);
 
 const tmuxPluginPath = resolve(root, 'ports/tmux/fovea.tmux');
 writeFileSync(tmuxPluginPath, buildTmuxPlugin(), 'utf8');

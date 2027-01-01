@@ -13,24 +13,26 @@ Fovea avoids harsh pure black (`#000000`) and pure white (`#ffffff`) extremes, p
 
 ## Flavors & Palette
 
+![Fovea Dusk and Fovea Paper Color Palettes](assets/palette.svg)
+
 - **Fovea Dusk** (`dark`) — Low blue light, reduced halation for night and low-light sessions.
 - **Fovea Paper** (`light`) — Warm paper surfaces with deep ink contrast for daylight and bright rooms.
 
 | Token | Fovea Dusk | Fovea Paper | Role |
 | --- | --- | --- | --- |
-| `bg` | `#211f1c` | `#f2ede4` | Primary background |
-| `surface` | `#2a2723` | `#e7e0d3` | Elevated surfaces, sidebars, status bars |
-| `overlay` | `#332f2a` | `#ddd4c4` | Active selections, popups, hover states |
-| `border` | `#3d3832` | `#cfc6b6` | Subtle dividers and borders |
-| `fg` | `#dfd7cb` | `#332f2a` | Primary text |
-| `muted` | `#968d80` | `#736b5e` | Comments, line numbers, secondary text |
-| `amber` | `#d8a05e` | `#9e5d18` | Primary accent, functions, cursors, warnings |
-| `sage` | `#8eb08e` | `#3f6b47` | Strings, additions, success states |
-| `teal` | `#85aba5` | `#2f6a66` | Types, classes, paths, info states |
-| `sand` | `#c9b078` | `#85641b` | Properties, attributes, parameters |
-| `clay` | `#cf8b72` | `#a64d32` | Numbers, constants, operators, escapes |
-| `rose` | `#cf7470` | `#a63a3a` | Errors, deletions, tags, language builtins |
-| `mauve` | `#b594a8` | `#7a4c6b` | Keywords, control flow, storage modifiers |
+| `bg` | <img src="assets/swatches/dusk-bg.svg" width="14" height="14" alt="#211f1c" /> `#211f1c` | <img src="assets/swatches/paper-bg.svg" width="14" height="14" alt="#f2ede4" /> `#f2ede4` | Primary background |
+| `surface` | <img src="assets/swatches/dusk-surface.svg" width="14" height="14" alt="#2a2723" /> `#2a2723` | <img src="assets/swatches/paper-surface.svg" width="14" height="14" alt="#e7e0d3" /> `#e7e0d3` | Elevated surfaces, sidebars, status bars |
+| `overlay` | <img src="assets/swatches/dusk-overlay.svg" width="14" height="14" alt="#332f2a" /> `#332f2a` | <img src="assets/swatches/paper-overlay.svg" width="14" height="14" alt="#ddd4c4" /> `#ddd4c4` | Active selections, popups, hover states |
+| `border` | <img src="assets/swatches/dusk-border.svg" width="14" height="14" alt="#3d3832" /> `#3d3832` | <img src="assets/swatches/paper-border.svg" width="14" height="14" alt="#cfc6b6" /> `#cfc6b6` | Subtle dividers and borders |
+| `fg` | <img src="assets/swatches/dusk-fg.svg" width="14" height="14" alt="#dfd7cb" /> `#dfd7cb` | <img src="assets/swatches/paper-fg.svg" width="14" height="14" alt="#332f2a" /> `#332f2a` | Primary text |
+| `muted` | <img src="assets/swatches/dusk-muted.svg" width="14" height="14" alt="#968d80" /> `#968d80` | <img src="assets/swatches/paper-muted.svg" width="14" height="14" alt="#736b5e" /> `#736b5e` | Comments, line numbers, secondary text |
+| `amber` | <img src="assets/swatches/dusk-amber.svg" width="14" height="14" alt="#d8a05e" /> `#d8a05e` | <img src="assets/swatches/paper-amber.svg" width="14" height="14" alt="#9e5d18" /> `#9e5d18` | Primary accent, functions, cursors, warnings |
+| `sage` | <img src="assets/swatches/dusk-sage.svg" width="14" height="14" alt="#8eb08e" /> `#8eb08e` | <img src="assets/swatches/paper-sage.svg" width="14" height="14" alt="#3f6b47" /> `#3f6b47` | Strings, additions, success states |
+| `teal` | <img src="assets/swatches/dusk-teal.svg" width="14" height="14" alt="#85aba5" /> `#85aba5` | <img src="assets/swatches/paper-teal.svg" width="14" height="14" alt="#2f6a66" /> `#2f6a66` | Types, classes, paths, info states |
+| `sand` | <img src="assets/swatches/dusk-sand.svg" width="14" height="14" alt="#c9b078" /> `#c9b078` | <img src="assets/swatches/paper-sand.svg" width="14" height="14" alt="#85641b" /> `#85641b` | Properties, attributes, parameters |
+| `clay` | <img src="assets/swatches/dusk-clay.svg" width="14" height="14" alt="#cf8b72" /> `#cf8b72` | <img src="assets/swatches/paper-clay.svg" width="14" height="14" alt="#a64d32" /> `#a64d32` | Numbers, constants, operators, escapes |
+| `rose` | <img src="assets/swatches/dusk-rose.svg" width="14" height="14" alt="#cf7470" /> `#cf7470` | <img src="assets/swatches/paper-rose.svg" width="14" height="14" alt="#a63a3a" /> `#a63a3a` | Errors, deletions, tags, language builtins |
+| `mauve` | <img src="assets/swatches/dusk-mauve.svg" width="14" height="14" alt="#b594a8" /> `#b594a8` | <img src="assets/swatches/paper-mauve.svg" width="14" height="14" alt="#7a4c6b" /> `#7a4c6b` | Keywords, control flow, storage modifiers |
 
 ## Ports
 
