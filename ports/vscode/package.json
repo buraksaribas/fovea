@@ -1,0 +1,56 @@
+{
+  "name": "fovea-theme",
+  "displayName": "Fovea Theme",
+  "description": "Optically calibrated, anti-halation colorscheme ecosystem for long coding sessions.",
+  "version": "0.1.0",
+  "publisher": "burksribs",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#211f1c",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/buraksaribas/fovea.git"
+  },
+  "homepage": "https://github.com/buraksaribas/fovea#readme",
+  "bugs": {
+    "url": "https://github.com/buraksaribas/fovea/issues"
+  },
+  "qna": "marketplace",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "fovea",
+    "dark",
+    "light",
+    "anti-halation",
+    "warm",
+    "eye-care",
+    "low-blue-light",
+    "astigmatism"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "id": "Fovea Dusk",
+        "label": "Fovea Dusk",
+        "uiTheme": "vs-dark",
+        "path": "./themes/fovea-dusk-color-theme.json"
+      },
+      {
+        "id": "Fovea Paper",
+        "label": "Fovea Paper",
+        "uiTheme": "vs",
+        "path": "./themes/fovea-paper-color-theme.json"
+      }
+    ]
+  }
+}
