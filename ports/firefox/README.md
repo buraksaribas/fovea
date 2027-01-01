@@ -9,6 +9,13 @@ Provides three WebExtension static theme variants:
 
 Covers window frame, tabs, toolbar, URL bar focus & selection, icons, popups/menus, sidebars, and the New Tab Page (`about:newtab`).
 
+## One-Click Install via Firefox Color (No Custom `.xpi` Needed)
+
+If you use the official [Firefox Color](https://color.firefox.com/) add-on (or want to preview and customize Fovea live in your browser), click a link below to load all 36 palette colors directly:
+
+- **[Open Fovea Dusk in Firefox Color](https://color.firefox.com/?theme=XQAAAAIkBAAAAAAAAABBqUqGk9nLKu3inBO148li1rzEU4WDTIbcBSz6BoWsIzhSHaIn9y_9DnBlaVZWCPCvaB58hqHIjJmVnvoqHf4bHE5GUb4BjHbyxlOpaKhxXfP8wnWtQx-gf-pWUWnIFfmFKWkIQ61XfhRYZbFittykN4pp39z4YnY1x5OSZw3hGSztLlPej2gtBHxxNmWYx3m_q229K2bzdvfBrvZ0-Uluv-pIFQcsHg4Ku3W1-VRnuE5I1_E_8ipasqGP4UauFJocIA3HLMQY1R3aRACnfKc2H3Jmj4JYKLZnG_lXBYM7OIZ-4dQV8d-CHBz16p6T9zAeOt9zsYxDJmvAA0DD1obZvIPPL6lycifFxOv59JOYqE-dnhl_Cp0_2joUA5iBEL4WkLx40F0OAKRB-Q57RHqmNWQXBu8qUpHyWvhhs8HVYcLGoHEazR7K_hxFDu3o52GbQxvDTnyFtiIGg2sdog1ABrc-mFS_yf3H1Jnj9YKvf3qyw7E0aDzKDfWsTfpIlxUvwNBf_-5gdYM)**
+- **[Open Fovea Paper in Firefox Color](https://color.firefox.com/?theme=XQAAAAI7BAAAAAAAAABBqUqGk9nLKu94oTvca-Y_mxUZGL4eWWoJ1haheAQpcs6iS0wSv9tzfWd0DwikDOwfNmQ9jiBibRKPWlSDobiTgKt5Lahmt7gZ9sWG4OV3zC0ZpKBl_nYKxxZgk1PGZeOCpRQYVwtpu_hdGk2M0atWbjYag-yPKGvHcPMsOwHybIJFYUCtmBQb5NMM_8_JdEE56HsRLyhaVPNqTBnNMGBshEVz62Fyy1xMM1BGmhlinJIVxRBQkOLGqtCbQJXzd1Gbms1uKDF8G8a6ZTzQxETvG8vyyvY7bju0oBKhNDtO7dDvytFYHGq6i_nPJJAncjkXQCOss3jwG-jnD1P0tq8GiwsZcBg7gRUIyczsGBAIPTLb93a_rXCNsbDXmwBmdAE7pxtA7Q0WOLvRrnwExXQKbwqNjvCAnsZp-jRpD_Pco9k1DSTbFP6HRklqUpiaGY3CcQo5fxUfNodKD_E2k3UxO7jT3dTmGA6k7zI9NdlgLOjR7C9PBWzprqRZaOiJRvq7RYy3MuGRKB_-Lhpe)**
+
 ## Quick Preview (Temporary Add-on)
 
 1. Open `about:debugging#/runtime/this-firefox` in Firefox.
