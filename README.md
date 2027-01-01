@@ -37,9 +37,9 @@ Fovea avoids harsh pure black (`#000000`) and pure white (`#ffffff`) extremes, p
 | Tool | Location | Highlights |
 | --- | --- | --- |
 | **Antigravity** | [`ports/antigravity/`](ports/antigravity/README.md) | Paired Dark/Light UI theme plugin with Strong Contrast overrides and Prism syntax tokens |
-| **Obsidian** | [`ports/obsidian/`](ports/obsidian/README.md) | Dual-mode CSS theme covering headings, callouts, code blocks, tags, graph view, and Canvas |
-| **Firefox** | [`ports/firefox/`](ports/firefox/README.md) | Static WebExtension themes (`fovea` adaptive + `fovea-dusk` / `fovea-paper`), Firefox Color links, optional `userContent.css` |
-| **VS Code** | [`ports/vscode/`](ports/vscode/README.md) | Full workbench, TextMate, semantic highlighting, integrated terminal (`burksribs.fovea-theme`) |
+| **Obsidian** | [`ports/obsidian/`](ports/obsidian/README.md) | Dual-mode CSS theme — [Obsidian Community Themes](https://community.obsidian.md/themes/fovea) |
+| **Firefox** | [`ports/firefox/`](ports/firefox/README.md) | Adaptive & standalone themes — [Firefox Add-ons (AMO)](https://addons.mozilla.org/en-US/firefox/addon/fovea/), Firefox Color, optional `userContent.css` |
+| **VS Code** | [`ports/vscode/`](ports/vscode/README.md) | Full workbench, TextMate, semantic highlighting, integrated terminal — [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=burksribs.fovea-theme) |
 | **Neovim** | [`ports/neovim/`](ports/neovim/README.md) | Pure Lua colorscheme plugin, Treesitter, LSP, diagnostics, popular plugins, lualine themes |
 | **Windows Terminal** | [`ports/windows-terminal/`](ports/windows-terminal/README.md) | Drop-in JSON Fragment Extension, standalone schemes, optional tab bar UI themes |
 | **tmux** | [`ports/tmux/`](ports/tmux/README.md) | Status bar, tabs, pane borders, copy mode, popups, menus, dynamic loader (no Nerd Fonts required) |

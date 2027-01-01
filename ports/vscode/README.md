@@ -38,7 +38,7 @@ Fovea avoids harsh pure black (`#000000`) and pure white (`#ffffff`) extremes, p
 
 ## Usage
 
-1. Install **Fovea Theme** (`burksribs.fovea-theme`) from the Visual Studio Code Marketplace.
+1. Install **[Fovea Theme](https://marketplace.visualstudio.com/items?itemName=burksribs.fovea-theme)** (`burksribs.fovea-theme`) from the Visual Studio Code Marketplace.
 2. Open the Color Theme picker with `Ctrl+K Ctrl+T` (`Cmd+K Cmd+T` on macOS).
 3. Select **Fovea Dusk** or **Fovea Paper**.
 

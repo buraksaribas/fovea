@@ -9,6 +9,10 @@ Provides three WebExtension static theme variants:
 
 Covers window frame, tabs, toolbar, URL bar focus & selection, icons, popups/menus, sidebars, and the New Tab Page (`about:newtab`).
 
+## Install from Firefox Add-ons (Recommended)
+
+Install directly from **[Mozilla Add-ons (AMO)](https://addons.mozilla.org/en-US/firefox/addon/fovea/)**.
+
 ## One-Click Install via Firefox Color (No Custom `.xpi` Needed)
 
 If you use the official [Firefox Color](https://color.firefox.com/) add-on (or want to preview and customize Fovea live in your browser), click a link below to load all 36 palette colors directly:
